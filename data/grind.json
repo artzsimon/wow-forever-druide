@@ -1,0 +1,214 @@
+{
+  "rows": [
+    {
+      "level": 30,
+      "zone": "Desolace",
+      "mob": "Scorpashi Snapper (30–31)",
+      "xpPerKill": 200,
+      "place": "Norden: Sichtungen bei ca. 60–70, 13–26 (wow-forever.gg, im Spiel gesehen)"
+    },
+    {
+      "level": 31,
+      "zone": "Desolace",
+      "mob": "Gritjaw Basilisk (31–32)",
+      "xpPerKill": 205,
+      "place": "Tethris Aran (foreverdroprate, nur 2 Zählungen)"
+    },
+    {
+      "level": 32,
+      "zone": "Desolace",
+      "mob": "Dread Swoop (32–33)",
+      "xpPerKill": 210,
+      "place": "Ort nicht belegt"
+    },
+    {
+      "level": 33,
+      "zone": "Desolace",
+      "mob": "Dread Swoop (32–33)",
+      "xpPerKill": 201,
+      "place": "Ort nicht belegt"
+    },
+    {
+      "level": 34,
+      "zone": "Desolace",
+      "mob": "Raging Thunder Lizard (33–34)",
+      "xpPerKill": 206,
+      "place": "Ort nicht belegt"
+    },
+    {
+      "level": 35,
+      "zone": "Düstermarschen",
+      "mob": "Bloodfen Raptor (35–36)",
+      "xpPerKill": 226,
+      "place": "Ort nicht belegt"
+    },
+    {
+      "level": 36,
+      "zone": "Düstermarschen",
+      "mob": "Bloodfen Raptor (35–36)",
+      "xpPerKill": 216,
+      "place": "Ort nicht belegt"
+    },
+    {
+      "level": 37,
+      "zone": "Düstermarschen",
+      "mob": "Drywallow Snapper (37–38)",
+      "xpPerKill": 236,
+      "place": "The Quagmire (foreverdroprate, 3 Zählungen)"
+    },
+    {
+      "level": 38,
+      "zone": "Düstermarschen",
+      "mob": "Drywallow Snapper (37–38)",
+      "xpPerKill": 225,
+      "place": "The Quagmire (foreverdroprate, 3 Zählungen)"
+    },
+    {
+      "level": 39,
+      "zone": "Feralas",
+      "mob": "Longtooth Runner (40–41)",
+      "xpPerKill": 258,
+      "place": "Ort nicht belegt"
+    },
+    {
+      "level": 40,
+      "zone": "Feralas",
+      "mob": "Longtooth Runner (40–41)",
+      "xpPerKill": 251,
+      "place": "Ort nicht belegt"
+    },
+    {
+      "level": 41,
+      "zone": "Feralas",
+      "mob": "Longtooth Runner (40–41)",
+      "xpPerKill": 240,
+      "place": "Ort nicht belegt"
+    },
+    {
+      "level": 42,
+      "zone": "Feralas",
+      "mob": "Woodpaw Mystic (42–43)",
+      "xpPerKill": 261,
+      "place": "Woodpaw Hills (foreverdroprate)"
+    },
+    {
+      "level": 43,
+      "zone": "Tanaris",
+      "mob": "Scorpid Tail Lasher (43–44)",
+      "xpPerKill": 267,
+      "place": "Waterspring Field (foreverdroprate)"
+    },
+    {
+      "level": 44,
+      "zone": "Tanaris",
+      "mob": "Blisterpaw Hyena (44–45)",
+      "xpPerKill": 272,
+      "place": "Waterspring Field (foreverdroprate)"
+    },
+    {
+      "level": 45,
+      "zone": "Tanaris",
+      "mob": "Blisterpaw Hyena (44–45)",
+      "xpPerKill": 260,
+      "place": "Waterspring Field (foreverdroprate)"
+    },
+    {
+      "level": 46,
+      "zone": "Tanaris",
+      "mob": "Glasshide Gazer (45–46)",
+      "xpPerKill": 265,
+      "place": "Waterspring Field (foreverdroprate, 3 Zählungen)"
+    },
+    {
+      "level": 47,
+      "zone": "Tanaris",
+      "mob": "Scorpid Dunestalker (46–47)",
+      "xpPerKill": 270,
+      "place": "Ort nicht belegt"
+    },
+    {
+      "level": 48,
+      "zone": "Azshara",
+      "mob": "Spitelash Serpent Guard (48–49)",
+      "xpPerKill": 292,
+      "place": "Ruins of Eldarath, Temple of Zin-Malor (foreverdroprate)"
+    },
+    {
+      "level": 49,
+      "zone": "Azshara",
+      "mob": "Spitelash Serpent Guard (48–49)",
+      "xpPerKill": 280,
+      "place": "Ruins of Eldarath, Temple of Zin-Malor (foreverdroprate)"
+    },
+    {
+      "level": 50,
+      "zone": "Azshara",
+      "mob": "Thunderhead Skystormer (50–51)",
+      "xpPerKill": 310,
+      "place": "Ort nicht belegt"
+    },
+    {
+      "level": 51,
+      "zone": "Azshara",
+      "mob": "Spitelash Siren (50–52)",
+      "xpPerKill": 308,
+      "place": "Ruins of Eldarath, Temple of Zin-Malor, Southridge Beach (foreverdroprate)"
+    },
+    {
+      "level": 52,
+      "zone": "Azshara",
+      "mob": "Spitelash Siren (50–52)",
+      "xpPerKill": 295,
+      "place": "Ruins of Eldarath, Temple of Zin-Malor, Southridge Beach (foreverdroprate)"
+    },
+    {
+      "level": 53,
+      "zone": "Westliche Pestländer",
+      "mob": "Diseased Wolf (53–54)",
+      "xpPerKill": 318,
+      "place": "Ort nicht belegt"
+    },
+    {
+      "level": 54,
+      "zone": "Winterquell",
+      "mob": "Suffering Highborne (54–55)",
+      "xpPerKill": 323,
+      "place": "The Ruins of Kel'Theril, Lake Kel'Theril (foreverdroprate)"
+    },
+    {
+      "level": 55,
+      "zone": "Silithus",
+      "mob": "Stonelash Scorpid (54–55)",
+      "xpPerKill": 310,
+      "place": "Hive'Ashi (foreverdroprate)"
+    },
+    {
+      "level": 56,
+      "zone": "Silithus",
+      "mob": "Stonelash Pincer (56–57)",
+      "xpPerKill": 325,
+      "place": "Hive'Ashi, Hive'Zora (foreverdroprate)"
+    },
+    {
+      "level": 57,
+      "zone": "Silithus",
+      "mob": "Stonelash Flayer (58–59)",
+      "xpPerKill": 338,
+      "place": "Ort nicht belegt"
+    },
+    {
+      "level": 58,
+      "zone": "Silithus",
+      "mob": "Stonelash Flayer (58–59)",
+      "xpPerKill": 325,
+      "place": "Ort nicht belegt"
+    },
+    {
+      "level": 59,
+      "zone": "Silithus",
+      "mob": "Twilight Avenger (57–59)",
+      "xpPerKill": 329,
+      "place": "Ort nicht belegt"
+    }
+  ]
+}

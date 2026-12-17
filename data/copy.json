@@ -1,0 +1,532 @@
+{
+  "title": "WoW Forever: Druiden-Leveling 1–60",
+  "summary": "Talentplaner, Questgebiete und Kill-Rechner für Drar Antula, Skyborne-Druidin der Horde (Level 32), in World of Warcraft: Forever, Patch 1.60.1, offizielle Blizzard-Realms mit 1×-XP. Datenstand 17.12.2026. Jede Zahl mit Quelle; Lücken sind als „nicht belegt“ markiert.",
+  "toc": [
+    {
+      "id": "version",
+      "label": "Version & Annahmen"
+    },
+    {
+      "id": "charakter",
+      "label": "Dein Charakter"
+    },
+    {
+      "id": "route",
+      "label": "Skyborne-Horde-Weg"
+    },
+    {
+      "id": "talente",
+      "label": "Talentbaum (interaktiv)"
+    },
+    {
+      "id": "reihenfolge",
+      "label": "Punktereihenfolge ab Level 32"
+    },
+    {
+      "id": "gebiete",
+      "label": "Questgebiete je Levelbereich"
+    },
+    {
+      "id": "rechner",
+      "label": "Mobkills & XP-Rechner"
+    },
+    {
+      "id": "luecken",
+      "label": "Was ohne Quelle bleibt"
+    },
+    {
+      "id": "quellen",
+      "label": "Quellen"
+    }
+  ],
+  "versionFacts": [
+    {
+      "label": "Spiel",
+      "value": "World of Warcraft: Forever (offiziell von Blizzard, Classic+), Launch 4. November 2026 – legacyofwarcraft.com/db/patches/forever-1-60-1.html"
+    },
+    {
+      "label": "Patch / Build",
+      "value": "1.60.1, Client-Build 1.60.1.71427 in allen Regionen (EU eingeschlossen), geprüft am 15.12.2026 und erneut am 17.12.2026 über das offizielle Battle.net-Manifest us.version.battle.net/v2/products/wowf/versions. Zwischenstände seit dem 08.12.: 1.60.1.71346 (zuerst gesehen 09.12.2026) und 1.60.1.71427 (zuerst gesehen 14.12.2026), laut grimlightdepot.com/builds/"
+    },
+    {
+      "label": "Datenstand",
+      "value": "17.12.2026. Die offizielle Hotfix-Liste enthält seit dem 08.12. die Blöcke 8., 9., 10., 11., 14., 15. und 16. Dezember 2026: news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-14-2026 (die Adresse leitet auf die jeweils neueste Liste weiter)"
+    },
+    {
+      "label": "Neu seit 15.12.",
+      "value": "Hotfixes vom 15.12.2026: Heil-Klassen Paladin, Priester, Schamane und Krieger angepasst, dazu Dungeons und Raids (Shaper’s Terrace, Barrow Deeps, Hyjal Summit) und in Silverpine ein langsamerer Respawn in Beren’s Peril. Hotfixes vom 16.12.2026: Krieger-Talentfix sowie Anpassungen in den Raids Barrow Deeps, Hyjal Summit und bei Onyxia. Kein Druiden-Hotfix, keine XP-Änderung und keine Änderung an Mob-Leveln. Client-Build weiter 1.60.1.71427 (Manifest, 17.12.2026)"
+    },
+    {
+      "label": "Druiden-Tuning 07.12.",
+      "value": "Offiziell bestätigt in der Hotfix-Liste vom 7.12.2026: Natural Reaction Ausweichen 2/4/6/8/10 % (vorher 1/2/3/4/5 %), Thick Hide Rüstung pro Level 1/2/3 (vorher 0,66/1,33/2), Lacerate Waffenschaden pro Stapel 20 % (vorher 10 %); Bedrohung gesenkt bei Maul (1,75→1,2), Lacerate-Waffentreffer (3,33→1,5), Lacerate-Schaden-über-Zeit (3,33→2,3) und Primal Bite (3→2,1). Quelle: news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-7-2026. Betrifft vor allem Bär und Bedrohung, keine XP-Werte"
+    },
+    {
+      "label": "Neu seit 08.12.",
+      "value": "Kein Druiden-Hotfix und keine XP-Änderung in den Blöcken 8.–14.12. Fürs Leveling relevant: Weltbuffs „Warchief’s Blessing“ und „Might of Stormwind“ wirken seit 09.12. in allen Hauptstädten (u. a. Orgrimmar, Thunder Bluff, Undercity), aber nicht mehr in Durotar und im Brachland (news.blizzard.com, Hotfixes 9.12.). Riverglades: Der Murloc Tideskimmer heilt sich seit 10.12. weniger und mit 1,5 s Zauberzeit (Hotfixes 10.12.). Die drei Level-60-Raids Barrow Deeps, Hyjal Summit und Onyxia’s Lair sind seit 09.12.2026, 23:00 UTC (10.12., 00:00 MEZ) offen (news.blizzard.com/en-us/article/24320506/world-of-warcraft-forever-raids-now-live); für Level 32 nicht relevant"
+    },
+    {
+      "label": "XP-Kurve",
+      "value": "Unverändert gegenüber Classic: „We did not change the experience curve“ (Kris Zierhut) – icy-veins.com/wow-forever/news"
+    },
+    {
+      "label": "XP-Rate",
+      "value": "1× auf Blizzard-Realms. Ausnahme: Dungeon-Kills geben 60 % der Classic-XP (seit 8. Nov.), Dungeon-Questbonus halbiert"
+    },
+    {
+      "label": "Besonderheiten",
+      "value": "Druide: 52 Talente (Classic 47), Omen of Clarity (Level 20) und Nature's Grasp (Level 10) jetzt Grundfähigkeiten, Faerie Fire auch in Gestaltwandlung (Quelle: Blizzard Class Deep Dive); neue Zonen Zephras Isle, Riverglades, Shen'dralas, Mount Hyjal; Skyborne-Rasse; Legacy-Perk „Talented“ verschiebt Talentpunkte bis zu 5 Level nach vorn"
+    },
+    {
+      "label": "Druiden-Völker",
+      "value": "Nachtelf, Skyborne High Order (Allianz) · Tauren, Skyborne Windshaper (Horde)"
+    }
+  ],
+  "callout": {
+    "lead": "Annahme: offizieller Blizzard-Realm.",
+    "body": "Unter dem Namen gibt es auch Privatserver mit eigenen Raten (Forever Plus 1×, Hyjal standardmäßig 5×, Iserle 1–3×). Spielst du auf so einem, stell die XP-Rate im Kill-Rechner um; Talente und Quests sind dieselben, weil alle den Client 1.60.1 nutzen."
+  },
+  "characterFacts": [
+    {
+      "label": "Name",
+      "value": "Drar Antula (weiblich)"
+    },
+    {
+      "label": "Rasse / Klasse",
+      "value": "Skyborne (Windshaper) · Druide"
+    },
+    {
+      "label": "Fraktion",
+      "value": "Horde – Standard der Fraktions-Umschaltung bei den Questgebieten"
+    },
+    {
+      "label": "Ruleset / Region",
+      "value": "Normal · EU"
+    }
+  ],
+  "steps": [
+    {
+      "title": "Zephras Isle, Level 1–12",
+      "detail": "Startgebiet der Skyborne, Start in Thendall Village, Stadt Valanaar. Quelle: wowhead.com/forever/guide/zephras-isle-zone-overview"
+    },
+    {
+      "title": "Ausreise der Horde: Skyboat nach Mulgore / Thunder Bluff",
+      "detail": "Vom westlichen Dock in Valanaar per Skyboat zum Skywatcher Plateau knapp nördlich von Thunder Bluff; dort den Flugpunkt Thunder Bluff freischalten. Quelle: wowhead.com/forever/guide/zephras-isle-zone-overview, wow-hub.eu/en/routes/skyborne-windshaper"
+    },
+    {
+      "title": "Brachland (Crossroads)",
+      "detail": "Danach wie die übrige Horde auf Kalimdor. Ein zweites Skyborne-eigenes Levelgebiet zwischen 13 und 60 ist nicht belegt."
+    }
+  ],
+  "routeColumns": [
+    "Level",
+    "WoW Hub: Skyborne (Windshaper)",
+    "ForeverLevel: Skyborne Horde"
+  ],
+  "routeRows": [
+    [
+      "1–12",
+      "Zephras Isle (1–12)",
+      "Zephras Isle (Etappe 1–15)"
+    ],
+    [
+      "12–18",
+      "Brachland (12–15, 15–18), Crossroads und Camp Taurajo",
+      "Brachland (15–24)"
+    ],
+    [
+      "18–30",
+      "Stonetalon (18–21), Ashenvale (21–24), Hillsbrad (24–28), Thousand Needles (28–30)",
+      "Stonetalon (24–28), Ashenvale (28), Thousand Needles (28–30)"
+    ],
+    [
+      "30–40 · aktuell",
+      "Arathi (30–33), Desolace (33–35), Schlingendorntal (35–38), Riverglades ab 38 (38–42, Hub Rog'mar)",
+      "Desolace (30–37), Schlingendorntal (37–38), Arathi (38–39), Ödland ab 39; Riverglades kommt nicht vor"
+    ],
+    [
+      "ab 40",
+      "Ödland (42–43), Shen'dralas (43–45), Tanaris (45–46)",
+      "Ödland (39–42), Düstermarschen (42–43), Schlingendorntal (43–45), Sengende Schlucht (45–48)"
+    ]
+  ],
+  "routeParagraphs": [
+    "Beides Community-Routen, keine offizielle Blizzard-Route. WoW Hub: wow-hub.eu/en/routes/skyborne-windshaper (abgerufen 07.12.2026). ForeverLevel: getforeverlevel.com/skyborne-horde/ (Stand 14.11.2026, Game-Build 1.60.1.70888). Widerspruch Riverglades: WoW Hub plant Riverglades ab 38 ein, ForeverLevel lässt die Zone in seinen Etappen aus. WarcraftMaps führt laut Suchindex ebenfalls Riverglades 37–44 (warcraftmaps.com/leveling/route/windshaper-skyborne, Volltext am 07.12. nicht abrufbar). Für Ruleset Normal und EU ist keine abweichende Route belegt.",
+    "Hinweis zu Desolace (Forever-Client, wowfdb.com/zones/desolace/, Build 1.60.1.71427): Norden und Mitte liegen bei 30–34 (Thunder Axe Fortress 30, Sargeron 31, Kolkar Village 32, Shadowprey Village 33, Gelkis Village 34), Süden und Osten ab 35 (Kodo Graveyard 35, Ranazjar Isle 35, Magram Village 36, Valley of Spears 37, Mannoroc Coven 39). Die Horde-Quests in Desolace haben im Median Questlevel 37 (foreverchanges.pro/quests/desolace). Die Routenangaben 33–35 bzw. 30–37 gelten also nicht für die ganze Zone."
+  ],
+  "talentCaption": "Talentnamen wie im englischen Client. Tippen = Punkt setzen, „−“ = Punkt entfernen. Regeln: ab Level 10 ein Punkt pro Level, max. 51, neue Reihe je 5 Punkte im Baum, Pfeil-Voraussetzung muss voll sein.",
+  "talentHelp": "Deine Eingaben (aktuelles Level, verteilte Talentpunkte, Legacy-Perk Talented, gewählte Fraktion, gewähltes Levelband und die Kill-Rechner-Eingaben) werden in diesem Browser automatisch gespeichert und beim Öffnen wiederhergestellt. Der Speicher ist localStorage unter dem Schlüssel wow-forever-druide-v1 und bleibt nach Neuladen und nach dem Schließen des Tabs erhalten. Der Stand wird nicht ins Repository zurückgeschrieben. Für eine Aktualisierung der mitgelieferten Standardwerte das neue Level bitte im Chat nennen. „Build leeren“ setzt nur die Talentpunkte auf 0. „Gespeicherten Standard laden (Level 32)“ stellt den Stand aus dem Repository wieder her: Level 32, Feral-Leveling-Build, Horde, Kill-Rechner auf 1× ohne Buffs.",
+  "talentParagraphs": [
+    "Voreinstellung „Feral-Leveling“: 0/41/10 nach ForeverWisp (Katzen-Questing mit Bär als Reserve, geprüft gegen Build 1.60.1.71139, Stand 25. Nov.), Quelle: foreverwisp.com/guides/wow-forever-druid-leveling-talents. Bei Level 32 lädt sie die ersten 23 Punkte. Deine echte Verteilung kennst nur du: Zurücksetzen und nachklicken. Zur Gegenprobe zeigt ForeverChanges eine verbreitete Feral-Alternative 9/32/10: foreverchanges.pro/talents/druid.",
+    "Build-Lage: Page-Build 0/41/10 (ForeverWisp, Stand 25. Nov.) · Wowhead-Leveling-Guides enden bei 0/34/17 (Feral DPS, aktualisiert 02.12.2026: wowhead.com/forever/guide/classes/druid/feral/dps-leveling-tips · Feral Tank, aktualisiert 07.12.2026: wowhead.com/forever/guide/classes/druid/feral/tank-leveling-tips) · WowCamp empfiehlt 9/37/5 (wowcamp.fun/en/classes/druid/, Update 14.12.2026 betrifft nur Raid-Zeilen). Stand 15.12.2026: Wowhead-Guides weiter auf 02.12. bzw. 07.12.2026 datiert, ForeverWisp weiter 0/41/10 (Reviewed 25.11.2026); keine Quelle hat ihren Leveling-Build geändert. Einen offiziellen Leveling-Build gibt es nicht; der Baum auf dieser Page bleibt unverändert."
+  ],
+  "orderNote": "Reihenfolge laut ForeverWisp (0/41/10). Meilensteine: Shifting Power mit Punkt 31 (Level 40), danach Furor, Natural Instinct, Feral Charge, Thick Hide, Feral Instinct und 10 Punkte Wiederherstellung (Heart of the Wild, Naturalist). Mit dem Perk Talented verschiebt sich die Level-Spalte entsprechend.",
+  "zoneNote": "Levelbänder, Teilgebietslevel und niedrigste Mobs: Forever-Clientdaten über wowfdb.com/zones/ (Build 1.60.1.71427, Datenstand 10.12.2026), abgerufen am 17.12.2026. Die Spalte „Level (Client)“ ersetzt die früheren Community-Bänder aus wowforeverplaybook.com/wow-forever-leveling-guide; Hubs weiter von dort. Teilgebietslevel sind die im Client hinterlegten Stufen der Teilgebiete, keine gemessenen Mob-Level. Ausnahmen: Zephras Isle behält Blizzards Angabe 1–12; Shen’dralas hat kein Client-Band (weiter 40–55, umstritten); für Mount Hyjal steht weiter 60. Questlevel Min / Median: aus den Zonenseiten foreverchanges.pro/quests/ (je Zone eine Seite, Build 1.60.1.71427), je Fraktion inklusive neutraler Quests, nur Quests mit XP-Wert; die Spalte folgt der Fraktions-Umschaltung. Quests und XP: gezählt aus der Forever-Questdatenbank foreverchanges.pro/quests (5.729 Quests, Forever-XP), je Fraktion inklusive neutraler Quests. Die XP-Summe gilt für Abgabe im Questlevel und enthält nur Quests mit bekanntem Wert; die neuen Zonen Riverglades, Shen'dralas, Mount Hyjal und Zephras Isle haben ihre XP-Werte inzwischen in derselben Datenbank (Zonenseiten foreverchanges.pro/quests/riverglades, …/shendralas, …/mount-hyjal, …/zephras-isle, abgerufen 08.12.2026, am 15.12.2026 unverändert); die Summen sind volle Quest-XP aller gelisteten Quests je Fraktion, ein Charakter bekommt weniger, wenn er Quests auslässt. Einzelne Quests ohne XP-Wert stehen in der Spalte „ohne XP-Wert“. Für XP pro Stunde beim Questen je Gebiet gibt es keine belastbare Quelle (nicht belegt).",
+  "grindHeading": "Grind-Spots je Level (beide Fraktionen gleich)",
+  "grindNote": "Herkunft: Die Mob-Auswahl je Level stammt ursprünglich von NOHITJEROME (nohitjerome.com/wow-forever/grind/level-40/, eine Seite pro Level). Deren Fußzeile nennt als Quelle der Mob-Level die Classic-Datenbank VMaNGOS (Patch 1.12). Die Mob-Level sind jetzt gegen die Forever-Clientdaten bei wowfdb.com/zones/ (Build 1.60.1.71427) geprüft; korrigiert wurden Thunderhead Skystormer 50–51, Spitelash Siren 50–52, Stonelash Pincer 56–57, Stonelash Flayer 58–59 und Twilight Avenger 57–59. Gegenprobe mit Wowhead Forever: Stonelash Flayer dort 57–58, Thunderhead Skystormer 50–52 und Twilight Avenger 58–59, also abweichend; die Tabelle zeigt die wowfdb-Werte. Die XP/Kill-Werte stammen weiter aus den NOHITJEROME-Seiten. Die frühere Spalte XP/h war eine Modellrechnung mit 120 Kills pro Stunde und ist entfernt. Teilgebiete: foreverdroprate.com (im Spiel per Addon gezählt) und für Scorpashi Snapper wow-forever.gg (im Spiel gesehen); wo keine Forever-Quelle einen Ort nennt, steht „Ort nicht belegt“.",
+  "tempoHeading": "Gemessene oder offizielle Tempo-Werte",
+  "tempo": [
+    {
+      "title": "Scharlachrotes Kloster, Friedhof (Gruppe, ca. Level 30–35)",
+      "detail": "18.000 XP in 1 h 10 min, Quests extra; schwache Gruppe ohne AoE. Quelle: kami-labs.fr/en/wow-forever/niveaux-30-a-40-wow-forever-donjons-murlocs/",
+      "meta": "15.000 XP/h gemessen"
+    },
+    {
+      "title": "Witch Hill Murlocs, Düstermarschen (34–40)",
+      "detail": "Behauptung aus einem Video; das eingeblendete Addon zeigte bei Level 33 nur 23.000 XP/h. Blizzard hat die Respawns dort per Hotfix verlangsamt. Gleiche Quelle",
+      "meta": "30–35k XP/h, unbestätigt"
+    },
+    {
+      "title": "Questen Thousand Needles, Level 28 (Forever-Beta, Horde, ohne Erholt)",
+      "detail": "4 Quests (25–29) in 57 min, 17.264 XP. Ein Spieler, Beta vor den Live-Anpassungen an der Dungeon-XP. Quelle: us.forums.blizzard.com/en/wow/t/some-data-on-the-possible-leveling-journeys-dungeon-questing-and-mixing-them/2395335",
+      "meta": "18.173 XP/h, Beta"
+    },
+    {
+      "title": "Blizzard-Statistik Level 1–20",
+      "detail": "Im Schnitt 20,5 Stunden bis Level 20 (Classic 20,4 h). Quelle: icy-veins.com/wow-forever/news/blizzard-reveals-an-interesting-stat-about-wow-forevers-average-leveling-speed/",
+      "meta": "Ø 20,5 h bis Level 20"
+    }
+  ],
+  "formulaEqual": "XP pro Kill = 45 + 5 × Level (Mob = dein Level)",
+  "formulaNote": "Höhere Mobs: (45 + 5 × dein Level) × (1 + 0,05 × Differenz), gedeckelt bei +4 Level. Graue Mobs geben 0 XP; ZD und Grau-Grenze steigen mit dem Level (Tabellen: warcraft.wiki.gg/wiki/Mob_experience). In Forever zählt bei niedrigeren Mobs das Mob-Level als Basis, nicht deins; das zeigen Kill-Logs von peonbot.com/guides/kill-xp-formula/ (Level 8–12) und der Rechner wowhead.com/forever/experience-calculator. Für höhere Level ist das aus Classic übernommen und für Forever noch nicht gemessen. Erholt wird vereinfacht als ×2 für alle Kills gerechnet (real nur bis der Erholt-Pool leer ist). Satt-Buff +5 % auf Kill-XP: warcrafttavern.com/forever/guides/experience/.",
+  "bandKillsHeading": "Kills je Levelbereich",
+  "chartHeading": "Kills pro Level bei gleichlevelig, 1×, ohne Buffs",
+  "chartUnit": "Kills",
+  "xpTableHeading": "XP-Tabelle 1–60",
+  "xpTableNote": "XP pro Level: wowhead.com/forever/experience-calculator (identisch mit warcrafttavern.com/forever/guides/experience/), gesamt 4.084.700 XP. Spalten XP pro Kill und Kills folgen deinen Einstellungen oben.",
+  "gaps": [
+    {
+      "title": "XP pro Stunde beim Questen je Gebiet (Live)",
+      "detail": "Auch am 15.12.2026 keine Live-Messung und keine offizielle Zahl gefunden. Der einzige Quest-Messwert ist der Beta-Wert 18.173 XP/h (Thousand Needles, Level 28) oben; auch für Grind gibt es keine gemessenen XP/h.",
+      "status": "nicht belegt",
+      "tone": "warning"
+    },
+    {
+      "title": "Quest-XP der neuen Zonen",
+      "detail": "Inzwischen gelistet: ForeverChanges zeigt auf den Zonenseiten je Quest einen Forever-XP-Wert (abgerufen 08.12.2026, am 15.12.2026 unverändert), eingetragen in der Gebietstabelle. Offen bleiben einzelne Quests ohne Wert: Zephras Isle 5, Mount Hyjal 1.",
+      "status": "teilweise belegt",
+      "tone": null
+    },
+    {
+      "title": "Levelband von Shen'dralas",
+      "detail": "Blizzard hat keins veröffentlicht (auch laut metammo.com, Datamine Build 71309 vom 05.12.2026). Fanseiten nennen 35–45 (Warcraft Wiki), 38–45 (classicwowforever.com, bytetavern.com), 40–45 (ForeverChanges, Questlevel) oder 45–55 (MeinMMO). In der Gebietstabelle steht deshalb weiter 40–55.",
+      "status": "nicht belegt",
+      "tone": "warning"
+    },
+    {
+      "title": "XP höherer Mobs in Forever",
+      "detail": "Formel aus Classic, für Forever nur bis Level 12 und nur nach unten per Log geprüft.",
+      "status": "unbestätigt",
+      "tone": "warning"
+    },
+    {
+      "title": "Mob-Level auf dem Server",
+      "detail": "Zonen-, Teilgebiets- und Mob-Level stammen aus dem Spielclient (wowfdb, Build 1.60.1.71427) bzw. aus Addon-Zählungen. Ob der Server davon abweicht, ist ohne Live-Messung nicht belegt. Bei fünf Grind-Mobs weichen wowfdb und Wowhead Forever voneinander ab (siehe Grind-Tabelle).",
+      "status": "nicht belegt",
+      "tone": "warning"
+    },
+    {
+      "title": "Teilgebiet der Grind-Mobs",
+      "detail": "Für Dread Swoop, Raging Thunder Lizard, Bloodfen Raptor, Longtooth Runner, Scorpid Dunestalker, Thunderhead Skystormer, Diseased Wolf, Stonelash Flayer und Twilight Avenger nennt keine geprüfte Forever-Quelle ein Teilgebiet.",
+      "status": "nicht belegt",
+      "tone": "warning"
+    },
+    {
+      "title": "Feral-Punktereihenfolge",
+      "detail": "Community-Vorschlag (ForeverWisp), keine gemessene Bestenliste; Blizzard-Änderungen nach dem 25. Nov. sind nicht eingearbeitet.",
+      "status": "Vorschlag",
+      "tone": null
+    }
+  ],
+  "sources": [
+    {
+      "title": "Patch 1.60.1 (Launch 4. Nov. 2026)",
+      "site": "legacyofwarcraft.com",
+      "href": "https://legacyofwarcraft.com/db/patches/forever-1-60-1.html"
+    },
+    {
+      "title": "Hotfixes 7. Dez. 2026: Druiden-Tuning",
+      "site": "Blizzard",
+      "href": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-7-2026"
+    },
+    {
+      "title": "Hotfix-Liste mit den Blöcken 8.–16. Dez. 2026",
+      "site": "Blizzard",
+      "href": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-14-2026"
+    },
+    {
+      "title": "Raids jetzt live (9. Dez. 2026)",
+      "site": "Blizzard",
+      "href": "https://news.blizzard.com/en-us/article/24320506/world-of-warcraft-forever-raids-now-live"
+    },
+    {
+      "title": "Build-Verlauf (71346, 71427)",
+      "site": "Grimlight Depot",
+      "href": "https://grimlightdepot.com/builds/"
+    },
+    {
+      "title": "Client-Build je Region (Manifest)",
+      "site": "Battle.net",
+      "href": "https://us.version.battle.net/v2/products/wowf/versions"
+    },
+    {
+      "title": "Zephras Isle: Startgebiet der Skyborne",
+      "site": "Wowhead",
+      "href": "https://www.wowhead.com/forever/guide/zephras-isle-zone-overview"
+    },
+    {
+      "title": "Skyborne (Windshaper) Levelroute 1–60",
+      "site": "WoW Hub",
+      "href": "https://www.wow-hub.eu/en/routes/skyborne-windshaper"
+    },
+    {
+      "title": "Skyborne Horde Levelroute",
+      "site": "ForeverLevel",
+      "href": "https://getforeverlevel.com/skyborne-horde/"
+    },
+    {
+      "title": "Feral DPS Leveling (0/34/17)",
+      "site": "Wowhead",
+      "href": "https://www.wowhead.com/forever/guide/classes/druid/feral/dps-leveling-tips"
+    },
+    {
+      "title": "Feral Tank Leveling (0/34/17)",
+      "site": "Wowhead",
+      "href": "https://www.wowhead.com/forever/guide/classes/druid/feral/tank-leveling-tips"
+    },
+    {
+      "title": "Druiden-Builds (9/37/5)",
+      "site": "WowCamp",
+      "href": "https://wowcamp.fun/en/classes/druid/"
+    },
+    {
+      "title": "Quest-XP neuer Zonen (Riverglades)",
+      "site": "ForeverChanges",
+      "href": "https://foreverchanges.pro/quests/riverglades"
+    },
+    {
+      "title": "Beta-Messung Questen 18.173 XP/h",
+      "site": "Blizzard-Forum",
+      "href": "https://us.forums.blizzard.com/en/wow/t/some-data-on-the-possible-leveling-journeys-dungeon-questing-and-mixing-them/2395335"
+    },
+    {
+      "title": "Class Deep Dives: Hunter und Druide",
+      "site": "Blizzard",
+      "href": "https://worldofwarcraft.blizzard.com/en-us/news/24301515/"
+    },
+    {
+      "title": "What's Next Panel: neue Zonen und Quests",
+      "site": "Blizzard",
+      "href": "https://worldofwarcraft.blizzard.com/en-us/news/24303862"
+    },
+    {
+      "title": "Dungeon-XP +50 % (8. Nov.)",
+      "site": "Blizzard-Forum",
+      "href": "https://us.forums.blizzard.com/en/wow/t/dungeon-enemy-xp-increased-november-8/2406595"
+    },
+    {
+      "title": "Dungeon-XP-Sperre, 12-Level-Regel (14. Nov.)",
+      "site": "Blizzard-Forum",
+      "href": "https://us.forums.blizzard.com/en/wow/t/player-level-dungeon-xp-adjustment-november-14/2416343"
+    },
+    {
+      "title": "XP-Kurve unverändert, Ø 20,5 h bis Level 20",
+      "site": "Icy Veins",
+      "href": "https://www.icy-veins.com/wow-forever/news/blizzard-reveals-an-interesting-stat-about-wow-forevers-average-leveling-speed/"
+    },
+    {
+      "title": "Druiden-Talente aus den Clientdaten",
+      "site": "ForeverChanges",
+      "href": "https://foreverchanges.pro/talents/druid"
+    },
+    {
+      "title": "Feral-Leveling 0/41/10 mit Reihenfolge",
+      "site": "ForeverWisp",
+      "href": "https://www.foreverwisp.com/guides/wow-forever-druid-leveling-talents"
+    },
+    {
+      "title": "Talentpunkte und Perk Talented",
+      "site": "WoW Forever Playbook",
+      "href": "https://wowforeverplaybook.com/wow-forever-talents"
+    },
+    {
+      "title": "Leveling-Guide: Zonen 1–60 je Fraktion",
+      "site": "WoW Forever Playbook",
+      "href": "https://wowforeverplaybook.com/wow-forever-leveling-guide"
+    },
+    {
+      "title": "Questdatenbank mit Forever-XP",
+      "site": "ForeverChanges",
+      "href": "https://foreverchanges.pro/quests"
+    },
+    {
+      "title": "Experience Calculator",
+      "site": "Wowhead",
+      "href": "https://www.wowhead.com/forever/experience-calculator"
+    },
+    {
+      "title": "Experience & Rested XP Guide",
+      "site": "Warcraft Tavern",
+      "href": "https://www.warcrafttavern.com/forever/guides/experience/"
+    },
+    {
+      "title": "Kill-XP-Formel, mit Logs geprüft",
+      "site": "PeonBot",
+      "href": "https://peonbot.com/guides/kill-xp-formula/"
+    },
+    {
+      "title": "Mob experience (ZD, Grau-Level)",
+      "site": "Warcraft Wiki",
+      "href": "https://warcraft.wiki.gg/wiki/Mob_experience"
+    },
+    {
+      "title": "Grind-Spots Level 40 (Seiten 30–59): ursprüngliche Mob-Auswahl, Mob-Level aus Classic 1.12",
+      "site": "NOHITJEROME",
+      "href": "https://nohitjerome.com/wow-forever/grind/level-40/"
+    },
+    {
+      "title": "Zonen-, Teilgebiets- und Mob-Level aus dem Client, Build 1.60.1.71427 (Desolace)",
+      "site": "WoW Forever DB",
+      "href": "https://wowfdb.com/zones/desolace/"
+    },
+    {
+      "title": "Zonenübersicht mit Client-Leveln aller Zonen",
+      "site": "WoW Forever DB",
+      "href": "https://wowfdb.com/zones/"
+    },
+    {
+      "title": "Desolace: Mobs mit Level und Teilgebiet, im Spiel per Addon gezählt",
+      "site": "Forever Drop Rate",
+      "href": "https://foreverdroprate.com/zones/405"
+    },
+    {
+      "title": "Scorpashi Snapper: Sichtungen in Desolace, im Spiel geprüft",
+      "site": "wow-forever.gg",
+      "href": "https://wow-forever.gg/db/npcs/4696-scorpashi-snapper/"
+    },
+    {
+      "title": "Desolace-Quests mit Questlevel (Build 1.60.1.71427)",
+      "site": "ForeverChanges",
+      "href": "https://foreverchanges.pro/quests/desolace"
+    },
+    {
+      "title": "Silithus-Mobs (Gegenprobe der Mob-Level)",
+      "site": "Wowhead Forever",
+      "href": "https://www.wowhead.com/forever/npcs?filter=na=Stonelash%20Flayer;cr=1377;crs=0;crv=0"
+    },
+    {
+      "title": "Level 30–40: Dungeons oder Murlocs",
+      "site": "Kami Labs",
+      "href": "https://kami-labs.fr/en/wow-forever/niveaux-30-a-40-wow-forever-donjons-murlocs/"
+    },
+    {
+      "title": "Privatserver Hyjal (5× Standard)",
+      "site": "hyjal.gg",
+      "href": "https://hyjal.gg/wow-forever-private-server"
+    },
+    {
+      "title": "Privatserver Iserle (1–3×)",
+      "site": "cosmicowl.net",
+      "href": "https://iserle.cosmicowl.net/guide?lang=en"
+    },
+    {
+      "title": "Privatserver Forever Plus (1×)",
+      "site": "wowforeverplus.net",
+      "href": "https://wowforeverplus.net/"
+    }
+  ],
+  "ui": {
+    "levelLabel": "Dein Level",
+    "levelPlaceholder": "z. B. 32",
+    "talentedLabel": "Legacy-Perk Talented",
+    "loadFeral": "Feral-Leveling laden",
+    "clearBuild": "Build leeren",
+    "loadStandard": "Gespeicherten Standard laden (Level 32)",
+    "xpInLabel": "XP im aktuellen Level",
+    "xpInPlaceholder": "z. B. 12000",
+    "rateLabel": "XP-Rate",
+    "diffLabel": "Mob-Level relativ zu dir",
+    "restedLabel": "Erholt (Kill-XP ×2)",
+    "fedLabel": "Satt-Buff (Kill-XP +5 %)",
+    "sameLevel": "gleiches Level",
+    "factionHorde": "Horde",
+    "factionAlliance": "Allianz",
+    "zoneColumnsHead": [
+      "Gebiet",
+      "Level (Client)",
+      "Niedrige Teilgebiete / niedrigste Mobs",
+      "Hohe Teilgebiete"
+    ],
+    "questHorde": "Horde-Quests: Min / Median",
+    "questAlliance": "Allianz-Quests: Min / Median",
+    "zoneColumnsTail": [
+      "Hub",
+      "Quests",
+      "Quest-XP (bekannt)",
+      "ohne XP-Wert",
+      "XP/h Questen"
+    ],
+    "grindColumns": [
+      "Level",
+      "Gebiet",
+      "Mob (Level)",
+      "XP/Kill",
+      "Teilgebiet"
+    ],
+    "orderColumns": [
+      "Level",
+      "Punkt",
+      "Talent",
+      "Rang",
+      "Baum"
+    ],
+    "bandColumns": [
+      "Levelbereich",
+      "XP gesamt",
+      "XP pro Kill",
+      "Kills"
+    ],
+    "xpColumns": [
+      "Level",
+      "XP bis nächstes",
+      "XP gesamt bis hier",
+      "XP pro Kill",
+      "Kills"
+    ],
+    "metricRest": "XP bis Level 60",
+    "metricPer": "XP pro Kill",
+    "metricNext": "Kills bis nächstes Level",
+    "metricTo60": "Kills bis Level 60",
+    "metricNextDetailSuffix": "XP fehlen",
+    "metricTo60Detail": "nur Kills, ohne Quests",
+    "equalMobs": "gleichlevelige Mobs",
+    "notRecorded": "nicht belegt",
+    "gray": "grau",
+    "dash": "—",
+    "pointsTooMany": "Punkte zu viel für dieses Level, bitte entfernen oder zurücksetzen.",
+    "resetMessage": "Standard geladen: Level 32, Feral-Leveling-Build, Horde.",
+    "backupHeading": "Stand sichern",
+    "backupIntro": "Export und Import laufen über denselben JSON-Stand wie der Browser-Speicher. So lässt sich der aktuelle Level- und Talentstand kopieren, als Datei sichern oder im Chat teilen.",
+    "copyJson": "JSON kopieren",
+    "downloadJson": "JSON-Datei laden",
+    "importJson": "JSON übernehmen",
+    "importPlaceholder": "JSON hier einfügen",
+    "rates": [
+      {
+        "value": "1",
+        "label": "1× (offizielle Realms)"
+      },
+      {
+        "value": "2",
+        "label": "2× (nur Privatserver)"
+      },
+      {
+        "value": "3",
+        "label": "3× (Privatserver, z. B. Iserle max.)"
+      },
+      {
+        "value": "5",
+        "label": "5× (Privatserver, z. B. Hyjal Standard)"
+      }
+    ]
+  }
+}

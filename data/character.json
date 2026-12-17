@@ -1,0 +1,22 @@
+{
+  "name": "Drar Antula",
+  "gender": "weiblich",
+  "race": "Skyborne Windshaper",
+  "className": "Druide",
+  "faction": "Horde",
+  "ruleset": "Normal",
+  "region": "EU",
+  "level": 32,
+  "asOf": "17.12.2026",
+  "defaults": {
+    "lvlS": "32",
+    "talented": "0",
+    "fac": "H",
+    "band": "30",
+    "xpInS": "",
+    "rate": "1",
+    "diff": "0",
+    "rested": false,
+    "fed": false
+  }
+}
