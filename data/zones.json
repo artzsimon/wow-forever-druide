@@ -1,0 +1,904 @@
+{
+  "bands": [
+    {
+      "id": "1",
+      "label": "1–30",
+      "lo": 1,
+      "hi": 30
+    },
+    {
+      "id": "30",
+      "label": "30–40 (aktuell)",
+      "lo": 30,
+      "hi": 40
+    },
+    {
+      "id": "40",
+      "label": "40–50",
+      "lo": 40,
+      "hi": 50
+    },
+    {
+      "id": "50",
+      "label": "50–60",
+      "lo": 50,
+      "hi": 61
+    }
+  ],
+  "zones": [
+    {
+      "en": "Teldrassil",
+      "de": "Teldrassil",
+      "playbookBand": "1–10",
+      "hubAlliance": "Dolanaar",
+      "hubHorde": null,
+      "slug": "teldrassil",
+      "alliance": {
+        "quests": 66,
+        "xp": 41080,
+        "withoutXp": 15
+      },
+      "horde": {
+        "quests": 1,
+        "xp": 1650,
+        "withoutXp": 0
+      },
+      "clientBand": "5–11",
+      "lowAreas": "Dolanaar 5, Lake Al'Ameth 5; Mobs ab 1",
+      "highAreas": "Rut'theran Village 11, Wellspring River 11",
+      "questLevelsHorde": "60 / 60 (nur 1 Quest)",
+      "questLevelsAlliance": "1 / 8,5"
+    },
+    {
+      "en": "Mulgore",
+      "de": "Mulgore",
+      "playbookBand": "1–10",
+      "hubAlliance": null,
+      "hubHorde": "Bloodhoof Village",
+      "slug": "mulgore",
+      "alliance": {
+        "quests": 0,
+        "xp": 0,
+        "withoutXp": 0
+      },
+      "horde": {
+        "quests": 64,
+        "xp": 19800,
+        "withoutXp": 28
+      },
+      "clientBand": "5–10",
+      "lowAreas": "Bloodhoof Village 5, Palemane Rock 5; Mobs ab 1",
+      "highAreas": "Galak Camp 9, Red Rocks 9, Skywatcher Plateau 10",
+      "questLevelsHorde": "2 / 9",
+      "questLevelsAlliance": "—"
+    },
+    {
+      "en": "Zephras Isle",
+      "de": "Zephras Isle",
+      "playbookBand": "1–12",
+      "hubAlliance": "Valanaar (High Order)",
+      "hubHorde": "Valanaar (Windshaper)",
+      "slug": "zephras-isle",
+      "alliance": {
+        "quests": 97,
+        "xp": 45565,
+        "withoutXp": 5
+      },
+      "horde": {
+        "quests": 100,
+        "xp": 46560,
+        "withoutXp": 5
+      },
+      "clientBand": "1–12 (Blizzard; Client-Teilgebiete 3–12)",
+      "lowAreas": "Start bei Level 1; Mobs ab 1",
+      "highAreas": "Ruins of Ban'aethal 12, Shadowgale Forest 12",
+      "questLevelsHorde": "1 / 9",
+      "questLevelsAlliance": "1 / 9,5"
+    },
+    {
+      "en": "Darkshore",
+      "de": "Dunkelküste",
+      "playbookBand": "10–20",
+      "hubAlliance": "Auberdine",
+      "hubHorde": null,
+      "slug": "darkshore",
+      "alliance": {
+        "quests": 80,
+        "xp": 76870,
+        "withoutXp": 9
+      },
+      "horde": {
+        "quests": 1,
+        "xp": 0,
+        "withoutXp": 1
+      },
+      "clientBand": "11–19",
+      "lowAreas": "Ameth'Aran 11, Bashal'Aran 11; Mobs ab 9",
+      "highAreas": "Remtravel's Excavation 19, Ruins of Mathystra 19",
+      "questLevelsHorde": "—",
+      "questLevelsAlliance": "10 / 17"
+    },
+    {
+      "en": "Westfall",
+      "de": "Westfall",
+      "playbookBand": "10–20",
+      "hubAlliance": "Sentinel Hill",
+      "hubHorde": null,
+      "slug": "westfall",
+      "alliance": {
+        "quests": 54,
+        "xp": 49775,
+        "withoutXp": 20
+      },
+      "horde": {
+        "quests": 7,
+        "xp": 7025,
+        "withoutXp": 0
+      },
+      "clientBand": "9–18",
+      "lowAreas": "The Jansen Stead 9; Mobs ab 9",
+      "highAreas": "The Dead Acre 18, The Dust Plains 18",
+      "questLevelsHorde": "16 / 16 (nur 7 Quests)",
+      "questLevelsAlliance": "9 / 16"
+    },
+    {
+      "en": "Loch Modan",
+      "de": "Loch Modan",
+      "playbookBand": "10–20",
+      "hubAlliance": "Thelsamar",
+      "hubHorde": null,
+      "slug": "loch-modan",
+      "alliance": {
+        "quests": 48,
+        "xp": 44865,
+        "withoutXp": 8
+      },
+      "horde": {
+        "quests": 2,
+        "xp": 0,
+        "withoutXp": 2
+      },
+      "clientBand": "10–18",
+      "lowAreas": "Thelsamar 10; Mobs ab 10",
+      "highAreas": "Algaz Gate 18, Mo'grosh Stronghold 18",
+      "questLevelsHorde": "12 / 22 (nur 2 Quests)",
+      "questLevelsAlliance": "10 / 16"
+    },
+    {
+      "en": "The Barrens",
+      "de": "Brachland",
+      "playbookBand": "10–25",
+      "hubAlliance": null,
+      "hubHorde": "Crossroads, Camp Taurajo",
+      "slug": "the-barrens",
+      "alliance": {
+        "quests": 22,
+        "xp": 16860,
+        "withoutXp": 6
+      },
+      "horde": {
+        "quests": 116,
+        "xp": 110070,
+        "withoutXp": 26
+      },
+      "clientBand": "10–25",
+      "lowAreas": "Camp Taurajo 10, Far Watch Post 10; Mobs ab 7",
+      "highAreas": "Razorfen Kraul 24, Bael Modan 25",
+      "questLevelsHorde": "10 / 18",
+      "questLevelsAlliance": "14 / 18"
+    },
+    {
+      "en": "Silverpine Forest",
+      "de": "Silberwald",
+      "playbookBand": "10–20",
+      "hubAlliance": null,
+      "hubHorde": "The Sepulcher",
+      "slug": "silverpine-forest",
+      "alliance": {
+        "quests": 2,
+        "xp": 0,
+        "withoutXp": 2
+      },
+      "horde": {
+        "quests": 52,
+        "xp": 35260,
+        "withoutXp": 11
+      },
+      "clientBand": "10–20",
+      "lowAreas": "The Sepulcher 10; Mobs ab 10",
+      "highAreas": "Beren's Peril 20",
+      "questLevelsHorde": "10 / 15",
+      "questLevelsAlliance": "—"
+    },
+    {
+      "en": "Redridge Mountains",
+      "de": "Rotkammgebirge",
+      "playbookBand": "15–25",
+      "hubAlliance": "Lakeshire",
+      "hubHorde": null,
+      "slug": "redridge-mountains",
+      "alliance": {
+        "quests": 42,
+        "xp": 46840,
+        "withoutXp": 6
+      },
+      "horde": {
+        "quests": 3,
+        "xp": 1350,
+        "withoutXp": 2
+      },
+      "clientBand": "15–25",
+      "lowAreas": "Lakeshire 15; Mobs ab 14",
+      "highAreas": "Render's Rock 25, Tower of Ilgalar 25",
+      "questLevelsHorde": "15 / 60 (nur 3 Quests)",
+      "questLevelsAlliance": "14 / 20"
+    },
+    {
+      "en": "Stonetalon Mountains",
+      "de": "Steinkrallengebirge",
+      "playbookBand": "15–27",
+      "hubAlliance": "Stonetalon Peak",
+      "hubHorde": "Sun Rock Retreat",
+      "slug": "stonetalon-mountains",
+      "alliance": {
+        "quests": 27,
+        "xp": 37305,
+        "withoutXp": 4
+      },
+      "horde": {
+        "quests": 35,
+        "xp": 44420,
+        "withoutXp": 6
+      },
+      "clientBand": "15–25",
+      "lowAreas": "Camp Aparaje 15, Grimtotem Post 15; Mobs ab 14",
+      "highAreas": "Stonetalon Peak 25, The Charred Vale 25",
+      "questLevelsHorde": "17 / 23",
+      "questLevelsAlliance": "21 / 22"
+    },
+    {
+      "en": "Ashenvale",
+      "de": "Eschental",
+      "playbookBand": "18–30",
+      "hubAlliance": "Astranaar",
+      "hubHorde": "Splintertree Post",
+      "slug": "ashenvale",
+      "alliance": {
+        "quests": 53,
+        "xp": 74150,
+        "withoutXp": 6
+      },
+      "horde": {
+        "quests": 30,
+        "xp": 44300,
+        "withoutXp": 8
+      },
+      "clientBand": "19–30",
+      "lowAreas": "Maestra's Post 19, Astranaar 20; Mobs ab 18",
+      "highAreas": "Felfire Hill 29, The Dor'Danil Barrow Den 30",
+      "questLevelsHorde": "19 / 27",
+      "questLevelsAlliance": "18 / 28"
+    },
+    {
+      "en": "Duskwood",
+      "de": "Dämmerwald",
+      "playbookBand": "18–30",
+      "hubAlliance": "Darkshire",
+      "hubHorde": null,
+      "slug": "duskwood",
+      "alliance": {
+        "quests": 76,
+        "xp": 87285,
+        "withoutXp": 5
+      },
+      "horde": {
+        "quests": 7,
+        "xp": 7550,
+        "withoutXp": 3
+      },
+      "clientBand": "19–30",
+      "lowAreas": "The Hushed Bank 19, Twilight Grove 19; Mobs ab 18",
+      "highAreas": "Manor Mistmantle 30",
+      "questLevelsHorde": "25 / 42 (nur 7 Quests)",
+      "questLevelsAlliance": "20 / 28"
+    },
+    {
+      "en": "Wetlands",
+      "de": "Sumpfland",
+      "playbookBand": "20–30",
+      "hubAlliance": "Menethil Harbor",
+      "hubHorde": null,
+      "slug": "wetlands",
+      "alliance": {
+        "quests": 67,
+        "xp": 65060,
+        "withoutXp": 27
+      },
+      "horde": {
+        "quests": 5,
+        "xp": 0,
+        "withoutXp": 5
+      },
+      "clientBand": "20–30",
+      "lowAreas": "Menethil Harbor 20, Dun Algaz 20; Mobs ab 18",
+      "highAreas": "Raptor Ridge 30",
+      "questLevelsHorde": "27 / 29 (nur 5 Quests)",
+      "questLevelsAlliance": "20 / 29"
+    },
+    {
+      "en": "Hillsbrad Foothills",
+      "de": "Vorgebirge des Hügellands",
+      "playbookBand": "20–30",
+      "hubAlliance": "Southshore",
+      "hubHorde": "Tarren Mill",
+      "slug": "hillsbrad-foothills",
+      "alliance": {
+        "quests": 17,
+        "xp": 27970,
+        "withoutXp": 4
+      },
+      "horde": {
+        "quests": 39,
+        "xp": 96605,
+        "withoutXp": 0
+      },
+      "clientBand": "20–31",
+      "lowAreas": "Tarren Mill 20; Mobs ab 20",
+      "highAreas": "Darrow Hill 31",
+      "questLevelsHorde": "20 / 30",
+      "questLevelsAlliance": "27 / 32"
+    },
+    {
+      "en": "Thousand Needles",
+      "de": "Tausend Nadeln",
+      "playbookBand": "25–35",
+      "hubAlliance": "Shimmering Flats",
+      "hubHorde": "Freewind Post",
+      "slug": "thousand-needles",
+      "alliance": {
+        "quests": 40,
+        "xp": 55450,
+        "withoutXp": 6
+      },
+      "horde": {
+        "quests": 65,
+        "xp": 102840,
+        "withoutXp": 7
+      },
+      "clientBand": "24–35",
+      "lowAreas": "Splithoof Crag 24, The Great Lift 25; Mobs ab 24",
+      "highAreas": "The Shimmering Flats 35",
+      "questLevelsHorde": "25 / 35",
+      "questLevelsAlliance": "30 / 37"
+    },
+    {
+      "en": "Alterac Mountains",
+      "de": "Alteracgebirge",
+      "playbookBand": "30–40",
+      "hubAlliance": "kein Hub",
+      "hubHorde": "kein Hub",
+      "slug": "alterac-mountains",
+      "alliance": {
+        "quests": 24,
+        "xp": 40325,
+        "withoutXp": 10
+      },
+      "horde": {
+        "quests": 8,
+        "xp": 270,
+        "withoutXp": 7
+      },
+      "clientBand": "27–39",
+      "lowAreas": "The Uplands 27; Mobs ab 15",
+      "highAreas": "Dandred's Fold 39",
+      "questLevelsHorde": "33 / 34 (nur 7 Quests)",
+      "questLevelsAlliance": "33 / 39"
+    },
+    {
+      "en": "Arathi Highlands",
+      "de": "Arathihochland",
+      "playbookBand": "30–40",
+      "hubAlliance": "Refuge Pointe",
+      "hubHorde": "Hammerfall",
+      "slug": "arathi-highlands",
+      "alliance": {
+        "quests": 31,
+        "xp": 77510,
+        "withoutXp": 4
+      },
+      "horde": {
+        "quests": 43,
+        "xp": 93230,
+        "withoutXp": 6
+      },
+      "clientBand": "30–40",
+      "lowAreas": "Hammerfall 30, Refuge Pointe 30; Mobs ab 28",
+      "highAreas": "Circles of Binding 38, Faldir's Cove 40",
+      "questLevelsHorde": "32 / 40",
+      "questLevelsAlliance": "31 / 39"
+    },
+    {
+      "en": "Desolace",
+      "de": "Desolace",
+      "playbookBand": "30–40",
+      "hubAlliance": "Nijel's Point",
+      "hubHorde": "Shadowprey Village",
+      "slug": "desolace",
+      "alliance": {
+        "quests": 60,
+        "xp": 97550,
+        "withoutXp": 22
+      },
+      "horde": {
+        "quests": 59,
+        "xp": 87470,
+        "withoutXp": 24
+      },
+      "clientBand": "30–39",
+      "lowAreas": "Norden/Mitte: Thunder Axe Fortress 30, Sargeron 31, Kolkar Village 32, Shadowprey Village 33, Gelkis Village 34; Mobs ab 29",
+      "highAreas": "Süden/Osten: Kodo Graveyard 35, Ranazjar Isle 35, Magram Village 36, Valley of Spears 37, Mannoroc Coven 39",
+      "questLevelsHorde": "31 / 37",
+      "questLevelsAlliance": "31 / 38"
+    },
+    {
+      "en": "Stranglethorn Vale",
+      "de": "Schlingendorntal",
+      "playbookBand": "30–45",
+      "hubAlliance": "Rebel Camp, Booty Bay",
+      "hubHorde": "Grom'gol, Booty Bay",
+      "slug": "stranglethorn-vale",
+      "alliance": {
+        "quests": 146,
+        "xp": 489420,
+        "withoutXp": 27
+      },
+      "horde": {
+        "quests": 142,
+        "xp": 484380,
+        "withoutXp": 30
+      },
+      "clientBand": "30–44",
+      "lowAreas": "Norden: Rebel Camp 30, Nesingwary's Expedition 31; Mobs ab 30",
+      "highAreas": "Süden: Booty Bay 42, Gurubashi Arena 43, Ruins of Aboraz 44",
+      "questLevelsHorde": "30 / 43,5",
+      "questLevelsAlliance": "30 / 43"
+    },
+    {
+      "en": "Riverglades",
+      "de": "Riverglades (neu)",
+      "playbookBand": "35–45",
+      "hubAlliance": "Farholde Keep",
+      "hubHorde": "Rog'mar, Bolder'ok",
+      "slug": "riverglades",
+      "alliance": {
+        "quests": 109,
+        "xp": 270610,
+        "withoutXp": 0
+      },
+      "horde": {
+        "quests": 93,
+        "xp": 240560,
+        "withoutXp": 0
+      },
+      "clientBand": "36–44",
+      "lowAreas": "Meadowsbrook 36, Southern Watch 36; Mobs ab 36 (Juvenile Paletusk 33–34)",
+      "highAreas": "Forlorn Pit 44, Twilight's Shroud 44",
+      "questLevelsHorde": "36 / 41",
+      "questLevelsAlliance": "22 / 40"
+    },
+    {
+      "en": "Dustwallow Marsh",
+      "de": "Düstermarschen",
+      "playbookBand": "35–45",
+      "hubAlliance": "Theramore",
+      "hubHorde": "Brackenwall Village",
+      "slug": "dustwallow-marsh",
+      "alliance": {
+        "quests": 33,
+        "xp": 44645,
+        "withoutXp": 11
+      },
+      "horde": {
+        "quests": 45,
+        "xp": 118250,
+        "withoutXp": 9
+      },
+      "clientBand": "36–43",
+      "lowAreas": "Brackenwall Village 36, Witch Hill 36; Mobs ab 35",
+      "highAreas": "Wyrmbog 43",
+      "questLevelsHorde": "35 / 40",
+      "questLevelsAlliance": "30 / 38"
+    },
+    {
+      "en": "Badlands",
+      "de": "Ödland",
+      "playbookBand": "35–45",
+      "hubAlliance": null,
+      "hubHorde": "Kargath",
+      "slug": "badlands",
+      "alliance": {
+        "quests": 35,
+        "xp": 86525,
+        "withoutXp": 6
+      },
+      "horde": {
+        "quests": 27,
+        "xp": 65025,
+        "withoutXp": 6
+      },
+      "clientBand": "36–45",
+      "lowAreas": "Camp Kosh 36, Hammertoe's Digsite 36; Mobs ab 35",
+      "highAreas": "Lethlor Ravine 45",
+      "questLevelsHorde": "37 / 40",
+      "questLevelsAlliance": "35 / 40"
+    },
+    {
+      "en": "Swamp of Sorrows",
+      "de": "Sümpfe des Elends",
+      "playbookBand": "35–45",
+      "hubAlliance": null,
+      "hubHorde": "Stonard",
+      "slug": "swamp-of-sorrows",
+      "alliance": {
+        "quests": 18,
+        "xp": 27725,
+        "withoutXp": 7
+      },
+      "horde": {
+        "quests": 24,
+        "xp": 54800,
+        "withoutXp": 7
+      },
+      "clientBand": "36–43",
+      "lowAreas": "Stonard 37, The Shifting Mire 36; Mobs ab 34",
+      "highAreas": "Pool of Tears 43",
+      "questLevelsHorde": "35 / 42",
+      "questLevelsAlliance": "34 / 38"
+    },
+    {
+      "en": "Shen'dralas",
+      "de": "Shen'dralas (neu)",
+      "playbookBand": "40–55",
+      "hubAlliance": "Hub unklar",
+      "hubHorde": "Hub unklar",
+      "slug": "shendralas",
+      "alliance": {
+        "quests": 38,
+        "xp": 92950,
+        "withoutXp": 0
+      },
+      "horde": {
+        "quests": 38,
+        "xp": 92950,
+        "withoutXp": 0
+      },
+      "clientBand": "40–55 (umstritten, kein Client-Band)",
+      "lowAreas": "Teilgebiete: kein Level im Client; einziger gelisteter Gegner Level 43",
+      "highAreas": "Teilgebiete: kein Level im Client",
+      "questLevelsHorde": "38 / 43",
+      "questLevelsAlliance": "38 / 43"
+    },
+    {
+      "en": "Feralas",
+      "de": "Feralas",
+      "playbookBand": "40–50",
+      "hubAlliance": "Feathermoon Stronghold",
+      "hubHorde": "Camp Mojache",
+      "slug": "feralas",
+      "alliance": {
+        "quests": 54,
+        "xp": 130670,
+        "withoutXp": 6
+      },
+      "horde": {
+        "quests": 43,
+        "xp": 131675,
+        "withoutXp": 6
+      },
+      "clientBand": "41–49",
+      "lowAreas": "Grimtotem Compound 41, Woodpaw Hills 41; Mobs ab 40",
+      "highAreas": "Ruins of Ravenwind 49, The Forgotten Coast 49",
+      "questLevelsHorde": "42 / 46",
+      "questLevelsAlliance": "42 / 47"
+    },
+    {
+      "en": "The Hinterlands",
+      "de": "Hinterland",
+      "playbookBand": "40–50",
+      "hubAlliance": "Aerie Peak",
+      "hubHorde": "Revantusk Village",
+      "slug": "the-hinterlands",
+      "alliance": {
+        "quests": 19,
+        "xp": 54890,
+        "withoutXp": 3
+      },
+      "horde": {
+        "quests": 34,
+        "xp": 156450,
+        "withoutXp": 2
+      },
+      "clientBand": "41–49",
+      "lowAreas": "Aerie Peak 41, Seradane 41; Mobs ab 40",
+      "highAreas": "Shaol'watha 49",
+      "questLevelsHorde": "42 / 48",
+      "questLevelsAlliance": "43 / 47"
+    },
+    {
+      "en": "Tanaris",
+      "de": "Tanaris",
+      "playbookBand": "40–50",
+      "hubAlliance": "Gadgetzan",
+      "hubHorde": "Gadgetzan",
+      "slug": "tanaris",
+      "alliance": {
+        "quests": 88,
+        "xp": 356920,
+        "withoutXp": 15
+      },
+      "horde": {
+        "quests": 91,
+        "xp": 363670,
+        "withoutXp": 16
+      },
+      "clientBand": "40–50",
+      "lowAreas": "Gadgetzan 40, Steamwheedle Port 40; Mobs ab 40",
+      "highAreas": "Caverns of Time 50, Valley of the Watchers 50",
+      "questLevelsHorde": "38 / 53",
+      "questLevelsAlliance": "38 / 54"
+    },
+    {
+      "en": "Searing Gorge",
+      "de": "Sengende Schlucht",
+      "playbookBand": "43–50",
+      "hubAlliance": "Thorium Point",
+      "hubHorde": "Thorium Point",
+      "slug": "searing-gorge",
+      "alliance": {
+        "quests": 32,
+        "xp": 111687,
+        "withoutXp": 5
+      },
+      "horde": {
+        "quests": 25,
+        "xp": 78400,
+        "withoutXp": 5
+      },
+      "clientBand": "43–48",
+      "lowAreas": "Tanner Camp 43; Mobs ab 42",
+      "highAreas": "Firewatch Ridge 48, The Cauldron 48",
+      "questLevelsHorde": "45 / 49",
+      "questLevelsAlliance": "45 / 49,5"
+    },
+    {
+      "en": "Azshara",
+      "de": "Azshara",
+      "playbookBand": "45–55",
+      "hubAlliance": "Talrendis Point",
+      "hubHorde": "Valormok",
+      "slug": "azshara",
+      "alliance": {
+        "quests": 44,
+        "xp": 128700,
+        "withoutXp": 23
+      },
+      "horde": {
+        "quests": 52,
+        "xp": 159200,
+        "withoutXp": 22
+      },
+      "clientBand": "42–55",
+      "lowAreas": "The Ruined Reaches 42, Haldarr Encampment 45; Mobs ab 45",
+      "highAreas": "Ravencrest Monument 54, Temple of Arkkoran 55",
+      "questLevelsHorde": "47 / 53",
+      "questLevelsAlliance": "47 / 55"
+    },
+    {
+      "en": "Blasted Lands",
+      "de": "Verwüstete Lande",
+      "playbookBand": "45–55",
+      "hubAlliance": "Nethergarde Keep",
+      "hubHorde": "Nethergarde Keep",
+      "slug": "blasted-lands",
+      "alliance": {
+        "quests": 33,
+        "xp": 99250,
+        "withoutXp": 15
+      },
+      "horde": {
+        "quests": 32,
+        "xp": 96420,
+        "withoutXp": 13
+      },
+      "clientBand": "46–55",
+      "lowAreas": "Rise of the Defiler 46; Mobs ab 45",
+      "highAreas": "Dreadmaul Post 55",
+      "questLevelsHorde": "50 / 55",
+      "questLevelsAlliance": "50 / 55"
+    },
+    {
+      "en": "Un'Goro Crater",
+      "de": "Krater von Un'Goro",
+      "playbookBand": "48–55",
+      "hubAlliance": "Marshal's Refuge",
+      "hubHorde": "Marshal's Refuge",
+      "slug": "ungoro-crater",
+      "alliance": {
+        "quests": 51,
+        "xp": 183525,
+        "withoutXp": 10
+      },
+      "horde": {
+        "quests": 50,
+        "xp": 177175,
+        "withoutXp": 10
+      },
+      "clientBand": "48–55",
+      "lowAreas": "Stomping Grounds 48, The Marshlands 48; Mobs ab 48",
+      "highAreas": "Fire Plume Ridge 55",
+      "questLevelsHorde": "50 / 53",
+      "questLevelsAlliance": "50 / 53"
+    },
+    {
+      "en": "Felwood",
+      "de": "Teufelswald",
+      "playbookBand": "48–55",
+      "hubAlliance": "Talonbranch Glade",
+      "hubHorde": "Bloodvenom Post",
+      "slug": "felwood",
+      "alliance": {
+        "quests": 76,
+        "xp": 210825,
+        "withoutXp": 4
+      },
+      "horde": {
+        "quests": 75,
+        "xp": 167850,
+        "withoutXp": 14
+      },
+      "clientBand": "47–54",
+      "lowAreas": "Deadwood Village 47, Morlos'Aran 47; Mobs ab 47",
+      "highAreas": "Felpaw Village 54, Timbermaw Hold 54",
+      "questLevelsHorde": "48 / 55",
+      "questLevelsAlliance": "48 / 55"
+    },
+    {
+      "en": "Burning Steppes",
+      "de": "Brennende Steppe",
+      "playbookBand": "50–58",
+      "hubAlliance": "Morgan's Vigil",
+      "hubHorde": "Flame Crest",
+      "slug": "burning-steppes",
+      "alliance": {
+        "quests": 22,
+        "xp": 68150,
+        "withoutXp": 5
+      },
+      "horde": {
+        "quests": 13,
+        "xp": 36700,
+        "withoutXp": 5
+      },
+      "clientBand": "50–59",
+      "lowAreas": "Dreadmaul Rock 50; Mobs ab 50",
+      "highAreas": "Altar of Storms 59",
+      "questLevelsHorde": "50 / 54 (nur 8 Quests)",
+      "questLevelsAlliance": "50 / 54"
+    },
+    {
+      "en": "Western Plaguelands",
+      "de": "Westliche Pestländer",
+      "playbookBand": "51–58",
+      "hubAlliance": "Chillwind Camp",
+      "hubHorde": "The Bulwark",
+      "slug": "western-plaguelands",
+      "alliance": {
+        "quests": 66,
+        "xp": 276200,
+        "withoutXp": 3
+      },
+      "horde": {
+        "quests": 66,
+        "xp": 258560,
+        "withoutXp": 4
+      },
+      "clientBand": "46–57",
+      "lowAreas": "The Writhing Haunt 46, Felstone Field 50; Mobs ab 50",
+      "highAreas": "Gahrron's Withering 57",
+      "questLevelsHorde": "50 / 55,5",
+      "questLevelsAlliance": "52 / 56"
+    },
+    {
+      "en": "Eastern Plaguelands",
+      "de": "Östliche Pestländer",
+      "playbookBand": "53–60",
+      "hubAlliance": "Light's Hope Chapel",
+      "hubHorde": "Light's Hope Chapel",
+      "slug": "eastern-plaguelands",
+      "alliance": {
+        "quests": 99,
+        "xp": 280225,
+        "withoutXp": 47
+      },
+      "horde": {
+        "quests": 103,
+        "xp": 303550,
+        "withoutXp": 46
+      },
+      "clientBand": "54–59",
+      "lowAreas": "Lake Mereldar 54, The Marris Stead 54; Mobs ab 52",
+      "highAreas": "Quel'Lithien Lodge 59, The Infectis Scar 59",
+      "questLevelsHorde": "55 / 58",
+      "questLevelsAlliance": "55 / 58"
+    },
+    {
+      "en": "Winterspring",
+      "de": "Winterquell",
+      "playbookBand": "53–60",
+      "hubAlliance": "Everlook",
+      "hubHorde": "Everlook",
+      "slug": "winterspring",
+      "alliance": {
+        "quests": 51,
+        "xp": 146684,
+        "withoutXp": 17
+      },
+      "horde": {
+        "quests": 45,
+        "xp": 136409,
+        "withoutXp": 14
+      },
+      "clientBand": "55–60",
+      "lowAreas": "Everlook 55, Starfall Village 55; Mobs ab 53",
+      "highAreas": "Darkwhisper Gorge 60, Frostwhisper Gorge 60",
+      "questLevelsHorde": "52 / 57,5",
+      "questLevelsAlliance": "52 / 58"
+    },
+    {
+      "en": "Silithus",
+      "de": "Silithus",
+      "playbookBand": "55–60",
+      "hubAlliance": "Cenarion Hold",
+      "hubHorde": "Cenarion Hold",
+      "slug": "silithus",
+      "alliance": {
+        "quests": 104,
+        "xp": 372284,
+        "withoutXp": 12
+      },
+      "horde": {
+        "quests": 104,
+        "xp": 372284,
+        "withoutXp": 12
+      },
+      "clientBand": "55–59",
+      "lowAreas": "Cenarion Hold 55, Hive'Ashi 55; Mobs ab 54",
+      "highAreas": "Staghelm Point 59, Twilight Outpost 59",
+      "questLevelsHorde": "55 / 60",
+      "questLevelsAlliance": "55 / 60"
+    },
+    {
+      "en": "Mount Hyjal",
+      "de": "Hyjal (neu)",
+      "playbookBand": "60",
+      "hubAlliance": "Level-60-Zone",
+      "hubHorde": "Level-60-Zone",
+      "slug": "mount-hyjal",
+      "alliance": {
+        "quests": 91,
+        "xp": 386000,
+        "withoutXp": 1
+      },
+      "horde": {
+        "quests": 90,
+        "xp": 398625,
+        "withoutXp": 1
+      },
+      "clientBand": "60",
+      "lowAreas": "kein Zonenband im Client; Mobs ab 55",
+      "highAreas": "kein Zonenband im Client",
+      "questLevelsHorde": "56 / 58",
+      "questLevelsAlliance": "56 / 58"
+    }
+  ]
+}
